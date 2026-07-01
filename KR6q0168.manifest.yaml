@@ -1,0 +1,961 @@
+canonical_identifier: bkk:krp/KR6q0168/v1
+canonical_location: https://kanripo.org/bkk/KR6q0168/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 闢妄救略說
+  identifiers:
+    alt_id:
+    - X65n1280
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X65/X65n1280.xml
+    old_id: X65n1280
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0168_000.yaml, hash: 'sha256:aaf1203962af4d77eaeb68de15beb7f44af41a19aa08666ae5be2fee79c427b4'}
+  - {seq: 1, filename: KR6q0168_001.yaml, hash: 'sha256:d590f4a1297e5f2237b4f70bf3e25dd57b3444de697f9e7bb3726775cf86fd1c'}
+  - {seq: 2, filename: KR6q0168_002.yaml, hash: 'sha256:852b8c1de9f4f5f67957eafcacc2afcd0c1b644c0fdcf5de7d9d9b8239cee203'}
+  - {seq: 3, filename: KR6q0168_003.yaml, hash: 'sha256:f4036de00c35a0f14153bbc5d792976150cf06be6d19aafed351785d209502d6'}
+  - {seq: 4, filename: KR6q0168_004.yaml, hash: 'sha256:8e99eea152ae449abd0ebded74e4397bb421113d592297be7104581a02dfa66a'}
+  - {seq: 5, filename: KR6q0168_005.yaml, hash: 'sha256:a1803c888c65dea1767773d75f386b3888af88dd650a5c9bec7274c750c3abd2'}
+  - {seq: 6, filename: KR6q0168_006.yaml, hash: 'sha256:dd02cbf8a04ad07ead467cac80843bfc8d9d05a910ca0ae68a22abb944c85c26'}
+  - {seq: 7, filename: KR6q0168_007.yaml, hash: 'sha256:ffe8a3bd7865ff7e3d3b9cd9d320f3356ec0630baddb71fcf5c3c40a14148b52'}
+  - {seq: 8, filename: KR6q0168_008.yaml, hash: 'sha256:ed4ad4dcc95be58eab8865ec614b4b99807eb9bc3a19ab283483100c8f589cc8'}
+  - {seq: 9, filename: KR6q0168_009.yaml, hash: 'sha256:72385fd603eaed24c97944e6fa5656b91d8ac979c904b842e620495cc7eea4f9'}
+  - {seq: 10, filename: KR6q0168_010.yaml, hash: 'sha256:a22442b2d9410c6c6c95916d2210f02c18d0fe60d8dbe721d6821fae015946bf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0168_000.markers.yaml, hash: 'sha256:99c6fd2c24ad50b0de4ae78cd53d4fda69f55600a9522cf4063dc2f7cc46ed87'}
+  - {seq: 1, role: markers, filename: assets/KR6q0168_001.markers.yaml, hash: 'sha256:c475eb2d30d123210061049044c0f063cdc44d52389f44a5461c547606d1383d'}
+  - {seq: 2, role: markers, filename: assets/KR6q0168_002.markers.yaml, hash: 'sha256:b80d7bf23c3f2169c36a75307ac828c1d9032da78d75dc3f645280204fc317af'}
+  - {seq: 3, role: markers, filename: assets/KR6q0168_003.markers.yaml, hash: 'sha256:5bac5070cf26481226a14fc262cc27854c37c89929a1e1b454d67dc47ec987bf'}
+  - {seq: 4, role: markers, filename: assets/KR6q0168_004.markers.yaml, hash: 'sha256:cfe56017aa27df479965ba772c4b097b10e0dcc84c42b3fd64546505bb91702d'}
+  - {seq: 5, role: markers, filename: assets/KR6q0168_005.markers.yaml, hash: 'sha256:2caaaa97700767b2ec7a4b786a644e7bcddcbacd017096be8434fd10218e4cbc'}
+  - {seq: 6, role: markers, filename: assets/KR6q0168_006.markers.yaml, hash: 'sha256:e45be238abb160e1b13c70e0bcb6b480e1111edf886daf0b790dbb4e77fb4bd6'}
+  - {seq: 7, role: markers, filename: assets/KR6q0168_007.markers.yaml, hash: 'sha256:4faf17c215609b67450fe2f09f238d0b146a3faf4ca12dbfad3980a61a80ef11'}
+  - {seq: 8, role: markers, filename: assets/KR6q0168_008.markers.yaml, hash: 'sha256:50e8af8848e2ce32519fae348946fa4d4d7d65bfdce2afbab6e66ffedb31f083'}
+  - {seq: 9, role: markers, filename: assets/KR6q0168_009.markers.yaml, hash: 'sha256:840e23da27a46b9300307e82fe2ea3de197781bd4bcf6347c82e8727447ec215'}
+  - {seq: 10, role: markers, filename: assets/KR6q0168_010.markers.yaml, hash: 'sha256:fcdd56b8b93da28748ffdbf1d0b7a25b64dccf037400bd8b4e750bb6134d00fb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0168_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1280-A 天童和尚闢妄救略說緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0168_X_000-mulu-2
+    span:
+    - front
+    - 602
+    - 602
+  label: 天童和尚闢妄救略說目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9170
+  label: 天童和尚闢妄救略說卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 七佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 毗婆尸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-3
+    span:
+    - body
+    - 41
+    - 41
+  label: 尸棄佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-4
+    span:
+    - body
+    - 74
+    - 74
+  label: 毗舍浮佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-5
+    span:
+    - body
+    - 108
+    - 108
+  label: 拘留孫佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-6
+    span:
+    - body
+    - 142
+    - 142
+  label: 拘那含牟尼佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-7
+    span:
+    - body
+    - 178
+    - 178
+  label: 迦葉佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0168_X_001-mulu-8
+    span:
+    - body
+    - 3119
+    - 3119
+  label: 釋迦牟尼佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 12384
+  label: 天童和尚闢妄救略說卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 西天祖師
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 一祖摩訶迦葉尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-3
+    span:
+    - body
+    - 426
+    - 426
+  label: 二祖阿難尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-4
+    span:
+    - body
+    - 828
+    - 828
+  label: 三祖商那和修尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-5
+    span:
+    - body
+    - 1104
+    - 1104
+  label: 四祖優波毱多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-6
+    span:
+    - body
+    - 1343
+    - 1343
+  label: 五祖提多迦尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-7
+    span:
+    - body
+    - 1739
+    - 1739
+  label: 六祖彌遮迦尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-8
+    span:
+    - body
+    - 2049
+    - 2049
+  label: 七祖婆須蜜尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-9
+    span:
+    - body
+    - 2224
+    - 2224
+  label: 八祖佛陀難提尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-10
+    span:
+    - body
+    - 2496
+    - 2496
+  label: 九祖伏䭾蜜多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-11
+    span:
+    - body
+    - 2619
+    - 2619
+  label: 十祖脇尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-12
+    span:
+    - body
+    - 2831
+    - 2831
+  label: 十一祖富那夜奢尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-13
+    span:
+    - body
+    - 3104
+    - 3104
+  label: 十二祖馬鳴大士者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-14
+    span:
+    - body
+    - 3498
+    - 3498
+  label: 十三祖迦毗摩羅尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-15
+    span:
+    - body
+    - 3898
+    - 3898
+  label: 十四祖龍樹尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-16
+    span:
+    - body
+    - 4225
+    - 4225
+  label: 十五祖迦那提婆尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-17
+    span:
+    - body
+    - 4558
+    - 4558
+  label: 十六祖羅睺羅多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-18
+    span:
+    - body
+    - 4973
+    - 4973
+  label: 十七祖僧伽難提尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-19
+    span:
+    - body
+    - 5436
+    - 5436
+  label: 十八祖伽耶舍多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-20
+    span:
+    - body
+    - 5666
+    - 5666
+  label: 十九祖鳩摩羅多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-21
+    span:
+    - body
+    - 5946
+    - 5946
+  label: 二十祖闍夜多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-22
+    span:
+    - body
+    - 6274
+    - 6274
+  label: 二十一祖婆修盤頭尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-23
+    span:
+    - body
+    - 6545
+    - 6545
+  label: 二十二祖摩拏羅尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-24
+    span:
+    - body
+    - 6783
+    - 6783
+  label: 二十三祖鶴勒那尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-25
+    span:
+    - body
+    - 7047
+    - 7047
+  label: 二十四祖師子比丘尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-26
+    span:
+    - body
+    - 7519
+    - 7519
+  label: 二十五祖婆舍斯多
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-27
+    span:
+    - body
+    - 7903
+    - 7903
+  label: 二十六祖不如密多尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0168_X_002-mulu-28
+    span:
+    - body
+    - 8297
+    - 8297
+  label: 二十七祖般若多羅尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 8481
+  label: 天童和尚闢妄救略說卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 東土祖師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 初祖菩提達磨大師者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-3
+    span:
+    - body
+    - 2767
+    - 2767
+  label: 二祖慧可大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-4
+    span:
+    - body
+    - 3276
+    - 3276
+  label: 三祖僧璨大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-5
+    span:
+    - body
+    - 4091
+    - 4091
+  label: 四祖道信大師者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-6
+    span:
+    - body
+    - 4262
+    - 4262
+  label: 五祖弘忍大師者
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0168_X_003-mulu-7
+    span:
+    - body
+    - 5123
+    - 5123
+  label: 六祖慧能大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 5598
+  label: 天童和尚闢妄救略說卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 六祖下
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 南嶽懷讓禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-mulu-3
+    span:
+    - body
+    - 1679
+    - 1679
+  label: 江西道一禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-mulu-4
+    span:
+    - body
+    - 2681
+    - 2681
+  label: 洪州百丈山懷海禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0168_X_004-mulu-5
+    span:
+    - body
+    - 4605
+    - 4605
+  label: 洪州黃檗希運禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0168_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 13965
+  label: 天童和尚闢妄救略說卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0168_X_005-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 鎮州臨濟義玄禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0168_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 8042
+  label: 天童和尚闢妄救略說卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0168_X_006-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 興化存獎禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0168_X_006-mulu-2
+    span:
+    - body
+    - 3216
+    - 3216
+  label: 汝州南院慧顒禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0168_X_006-mulu-3
+    span:
+    - body
+    - 3502
+    - 3502
+  label: 汝州風穴延沼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 14327
+  label: 天童和尚闢妄救略說卷之七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 汝州首山省念禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-2
+    span:
+    - body
+    - 3077
+    - 3077
+  label: 汾州太子院善昭禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-3
+    span:
+    - body
+    - 6794
+    - 6794
+  label: 潭州石霜楚圓慈明禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-4
+    span:
+    - body
+    - 8640
+    - 8640
+  label: 楊岐方會禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-5
+    span:
+    - body
+    - 9968
+    - 9968
+  label: 舒州白雲守端禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6q0168_X_007-mulu-6
+    span:
+    - body
+    - 11098
+    - 11098
+  label: 蘄州五祖法演禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 13857
+  label: 天童和尚闢妄救略說卷之八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 成都府昭覺寺克勤佛果禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-2
+    span:
+    - body
+    - 2281
+    - 2281
+  label: 平江虎丘紹隆禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-3
+    span:
+    - body
+    - 2465
+    - 2465
+  label: 明州天童應菴曇華禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-4
+    span:
+    - body
+    - 3197
+    - 3197
+  label: 明州天童密菴咸傑禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-5
+    span:
+    - body
+    - 3525
+    - 3525
+  label: 破菴先禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-6
+    span:
+    - body
+    - 3585
+    - 3585
+  label: 徑山無準師範禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-7
+    span:
+    - body
+    - 3824
+    - 3824
+  label: 仰山雪巖祖欽禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-8
+    span:
+    - body
+    - 4142
+    - 4142
+  label: 天目高峰原妙禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-9
+    span:
+    - body
+    - 5463
+    - 5463
+  label: 天目中峰明本禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-10
+    span:
+    - body
+    - 7058
+    - 7058
+  label: 伏龍聖壽寺千巖元長禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-11
+    span:
+    - body
+    - 7853
+    - 7853
+  label: 蘇州府鄧尉聖恩寺萬峰時蔚禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-12
+    span:
+    - body
+    - 8243
+    - 8243
+  label: 寶藏普持禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-13
+    span:
+    - body
+    - 8296
+    - 8296
+  label: 東明虗白慧旵禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-14
+    span:
+    - body
+    - 8721
+    - 8721
+  label: 杭州東明海舟普慈禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-15
+    span:
+    - body
+    - 11132
+    - 11132
+  label: 南京高峰寺寶峰明瑄禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-16
+    span:
+    - body
+    - 11464
+    - 11464
+  label: 天奇本瑞禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-17
+    span:
+    - body
+    - 12384
+    - 12384
+  label: 關子嶺絕學正聰禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-18
+    span:
+    - body
+    - 12665
+    - 12665
+  label: 笑巖月心德寶禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6q0168_X_008-mulu-19
+    span:
+    - body
+    - 13162
+    - 13162
+  label: 荊溪幻有正傳禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6q0168_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 7296
+  label: 天童和尚闢妄救略說卷之九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6q0168_X_009-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 明州天童密雲圓悟禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6q0168_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 11206
+  label: 天童和尚闢妄救略說卷之十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6q0168_X_010-mulu-1
+    span:
+    - body
+    - 5
+    - 5
+  label: 附三峰
+  type: mulu
+  level: 1
+hash: sha256:32934c2e9c9ce27b68ec5c772cbe612dee7ef1d4831f6bd3c6cc480007340687
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
