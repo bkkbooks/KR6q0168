@@ -21,7 +21,7 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0168_000.yaml, hash: 'sha256:61bac7aa0f836b272b8ebf37251359ac92f6d4b113bc6a9f036cfd88b7933790'}
+  - {seq: 0, filename: KR6q0168_000.yaml, hash: 'sha256:b6c05b3f3e0cecd614be00820e60737446d8a33ffb77f727a9b11ddf5f9195b0'}
   - {seq: 1, filename: KR6q0168_001.yaml, hash: 'sha256:d3e210a3898675415d165aabae282e1288a98eae48d60cb2e5575de4f8e12a6b'}
   - {seq: 2, filename: KR6q0168_002.yaml, hash: 'sha256:f99d12d1863a20198a92791b38f7e0dc2359f2459585952dbabc8b1e9f57ea41'}
   - {seq: 3, filename: KR6q0168_003.yaml, hash: 'sha256:84b4215c26eb606f3ae6eed69a36a309dcdb722a79cacc7181d0f4d539c313c6'}
@@ -33,7 +33,7 @@ assets:
   - {seq: 9, filename: KR6q0168_009.yaml, hash: 'sha256:c64f0d15cc00ca552eb3dd0370427019b5808c3322e5258caa4b5e7a366629d8'}
   - {seq: 10, filename: KR6q0168_010.yaml, hash: 'sha256:2896bbc53fab4e24fe9c5bc9c7716bd10d17538e7a353454e35b5d96fd35bd69'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0168_000.markers.yaml, hash: 'sha256:1b046171d61a248b4007fb84d6ce514c667d71f0974cead8be8ba9c9a89c7f54'}
+  - {seq: 0, role: markers, filename: assets/KR6q0168_000.markers.yaml, hash: 'sha256:dd94c8ddd7dba78eb2828721a4755216070bbd479376cdac07490dd35d7d5eac'}
   - {seq: 1, role: markers, filename: assets/KR6q0168_001.markers.yaml, hash: 'sha256:573efb2dfbb592339dac381ba94cfe17cff19c1a78c2abe996983ec329b9ab3e'}
   - {seq: 2, role: markers, filename: assets/KR6q0168_002.markers.yaml, hash: 'sha256:6f57de47641d18c7bc3ccd875bfb0600f3a9b431e84601e7858974426f633a99'}
   - {seq: 3, role: markers, filename: assets/KR6q0168_003.markers.yaml, hash: 'sha256:8f699c69ff1f45a95f7ae46f4f2d9cde5a3266b0f22edf1dae2d69e0a2aeba1d'}
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0168_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1280-A 天童和尚闢妄救略說緣起
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0168_X_000-mulu-2
     span:
-    - front
+    - body
     - 602
     - 602
   label: 天童和尚闢妄救略說目錄
@@ -955,7 +955,7 @@ table_of_contents:
   label: 附三峰
   type: mulu
   level: 1
-hash: sha256:7b171c26980ee0e397774e33182094cbdb9df0a03ec175651297ee01eb48bc59
+hash: sha256:8cbf8c8ec8336f5ea245fbbb7bc15091f20e16a355b1d894f797ad5b94fcd8c8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
